@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Items</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<div class="container"><div class="hero-banner">
+    <h1>Inventory Items</h1>
+    <p>View, search and manage all stored inventory items.</p>
+</div>
+
+
+    <div class="form-group">
+        <input type="text" id="searchInput" placeholder="Search item...">
+    </div>
+
+    <div class="form-group">
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+            <option value="Dairy">Dairy</option>
+            <option value="Grocery">Grocery</option>
+            <option value="Vegetable">Vegetable</option>
+            <option value="Fruit">Fruit</option>
+            <option value="Beverage">Beverage</option>
+            <option value="Snacks">Snacks</option>
+            <option value="Bakery">Bakery</option>
+            <option value="Frozen Food">Frozen Food</option>
+            <option value="Personal Care">Personal Care</option>
+            <option value="Cleaning">Cleaning</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <select id="typeFilter">
+            <option value="">All Types</option>
+            <option value="normal">Normal</option>
+            <option value="vegetable">Vegetable</option>
+            <option value="fruit">Fruit</option>
+        </select>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Item</th>
+                <th>Category</th>
+                <th>Quantity</th>
+                <th>Unit</th>
+                <th>Purchase Date</th>
+                <th>Expiry Date</th>
+                <th>Type</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="itemsTable"></tbody>
+    </table>
+</div>
+
+<script src="js/common.js"></script>
+<script src="js/view_items.js"></script>
+</body>
+</html>

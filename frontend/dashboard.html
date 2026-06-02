@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<div class="container"><div class="hero-banner">
+    <h1> Home Inventory Manager</h1>
+    <p>
+        Track household items, monitor expiry dates,
+        and manage inventory efficiently.
+    </p>
+</div>
+
+    <div class="page-header">
+        <h1>Dashboard</h1>
+        <p>Manage your home inventory, expiry alerts and smart suggestions.</p>
+    </div>
+
+    <div class="dashboard-grid">
+        <div class="dash-card blue-card">
+            <h3>Total Items</h3>
+            <h2 id="totalItems">0</h2>
+        </div>
+
+        <div class="dash-card orange-card">
+            <h3>Expiring Soon</h3>
+            <h2 id="expiringSoon">0</h2>
+        </div>
+
+        <div class="dash-card red-card">
+            <h3>Expired Items</h3>
+            <h2 id="expiredItems">0</h2>
+        </div>
+
+        <div class="dash-card green-card">
+            <h3>Smart Suggestions</h3>
+            <h2 id="smartSuggestions">0</h2>
+        </div>
+    </div>
+
+    <div class="section-box">
+        <h2>Expiry Alerts</h2>
+        <div id="expiryList"></div>
+    </div>
+
+    <div class="section-box">
+        <h2>Recent Items</h2>
+        <div id="recentItems"></div>
+    </div>
+
+</div>
+
+<script src="js/common.js"></script>
+<script src="js/notification.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
